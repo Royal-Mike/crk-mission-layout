@@ -1,4 +1,4 @@
-let index = 52;
+let index = 12;
 
 const cards = [
     // ----- COMMON -----
@@ -29,7 +29,7 @@ const cards = [
     {id:"C11", rarity:"Common", type:"Charm", method:"Auto", name:"Comforting Company", artist:"artsy_the_ghost",
     description:"[+1] Token for every [20] {Friend Hearts}<br>in circulation<br>//(Max of [30])//"},
     {id:"C12", rarity:"Common", type:"Sigil", method:"Auto", name:"Rock Sugar", artist:"artsy_the_ghost",
-    description:"!1 in 20 chance! for [+1] Gem<br>after using a {Common Charm}"},
+    description:"After using a {Charm}, !1 in 10 chance!<br>for [+1] Gem and ~self-destructs~"},
     {id:"C13", rarity:"Common", type:"Sigil", method:"Auto", name:"Lazy Waves", artist:"skooptroop",
     description:"[+4] card slots<br>~Self-destructs~ after using a {Charm}"},
     {id:"C14", rarity:"Common", type:"Charm", method:"Auto", name:"Sketchwalker", artist:"blueaquacat",
