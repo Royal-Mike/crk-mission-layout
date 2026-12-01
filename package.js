@@ -1,9 +1,9 @@
 const packages = [
     {
-        name:"Jolly Gift",
+        name:"Daily Streak Gift",
         header:"Happy Holidays!",
-        note:"Thank you for 4 Years of CrumbSeeking!<br>Take this FREE package as a token of our gratitude!",
-        footer:"Redeem this package by pinging <span class='discord_mention'>@royalmike</span> in <span class='discord_mention'>#crumbtalk</span>.",
+        note:"This package is dedicated to those who play CrumbSeeker!<br>Complete all Daily Missions 7 days in a row to claim it!",
+        footer:"Redeem this package by pinging <span class='discord_mention'>@royalmike</span> in <span class='discord_mention'>#crumb-talk</span> after you've completed the requirement.",
         background:"holidays/background0", cookie:"holidays/cookie0", currency:false, price:"FREE",
         colors:{
             header: "#93caf6",
@@ -12,54 +12,37 @@ const packages = [
             }
         },
         details:[
-            {name:"Tokens", image:"token", count:50},
-            {name:"Gem", image:"gem", count:1},
-            {name:"Friend Cards", image:"card", count:2}
-        ]
-    },
-    {
-        name:"Welcome Package",
-        header:"Newbie Bonus!",
-        note:"Are you new to CrumbSeeker and our community?<br>Take this FREE package and submit your Cookies to the game!",
-        footer:"This package is <span class='discord_mention'>automatically</span> redeemed for those who currently have <span class='discord_mention'>5 or less</span> Cookies in CrumbSeeker.",
-        background:"holidays/background1", cookie:"holidays/cookie1", currency:false, price:"FREE",
-        colors:{
-            header: "#9ddbc9ff",
-            details:{
-                header: "#73b5509c", item:"#88c9b5", image:"#4f7569"
-            }
-        },
-        details:[
-            {name:"HyperCubes", image:"cube", count:3},
-            {name:"V.S.C.", image:"vsc", count:1}
+            {name:"Medals", image:"medal", count:7},
+            {name:"Gold Medal", image:"gold_medal", count:1},
+            {name:"Pass", image:"pass", count:1},
         ]
     },
     {
         name:"Holiday Package",
-        header:"Great Offer!",
+        header:"AMAZING Offer!",
         note:"Purchase this package with ONLY a Pass<br>and receive amazing value for the cost!",
-        footer:"Purchase this package by using the <span class='discord_mention'>em/pay</span> command in <span class='discord_mention'>#commands</span>.",
+        footer:"Purchase this package by using the <span class='discord_mention'>/pay</span> command in <span class='discord_mention'>#commands</span>.",
         notice:"2 per member (2/2)",
-        background:"holidays/background2", cookie:"holidays/cookie2", currency:"pass", price:"1", method4:true,
+        background:"holidays/background1", cookie:"holidays/cookie1", currency:"pass", price:"1",
         colors:{
-            header: "#ffff60ff",
+            header: "rgb(136, 255, 96)",
             details:{
-                header: "#7b5025b5", item:"#7e5e32", image:"#3e2e18"
+                header: "#257b2fb5", item:"#327e42", image:"#183e20"
             }
         },
         details:[
-            {name:"HyperCube", image:"cube", count:1},
-            {name:"Medals", image:"medal", count:10},
-            {name:"Epic Friend Card", image:"card_epic", count:1}
+            {name:"HyperCubes", image:"cube", count:2},
+            {name:"Crumb Bytes", image:"byte", count:555555},
+            {name:"Burning Badge+", image:"badge_plus", count:1},
         ]
     },
     {
-        name:"Ko-fi Package",
-        header:"Support Us!",
-        note:"Purchase this package if you're into Dungeon Movesets<br>and support us in the process to keep the game going!",
-        footer:"Purchase this package by <span class='discord_mention'>donating</span> the price to Mike's <span class='discord_mention'>Ko-fi</span>.",
+        name:"Patreon Package",
+        header:"Give Mike your support!",
+        note:"Purchase this package if you want to support Mike directly<br>and receive benefits exclusive to Dungeon Movesets!",
+        footer:"Obtain this package by buying it on RoyalMike's <span class='discord_mention'>Patreon</span>.<br>*Tokens can only be used for covering Movesets' Extra Charges.",
         notice:"3 per member (3/3)",
-        background:"holidays/background3", cookie:"holidays/cookie3", currency:false, price:"$9.98", method4:true,
+        background:"holidays/background3", cookie:"holidays/cookie3", currency:false, price:"$9.98",
         colors:{
             header: "#ff943cff",
             details:{
@@ -67,33 +50,55 @@ const packages = [
             }
         },
         details:[
-            {name:"Gems", image:"gem", count:2},
             {name:"V.S.C.s", image:"vsc", count:3},
-            {name:"Searing Badge", image:"searing", count:1},
-            {name:"Legendary Friend Card", image:"card_legendary", count:1}
+            {name:"Talent Shapings", image:"ts", count:3},
+            {name:"Mystic Flourishes", image:"mf", count:3},
+            {name:"Tokens*", image:"token", count:300},
+            {separator:true, label:"OR"},
+            {name:"Super Virtualizer", image:"vs", count:1},
         ]
     },
     {
-        name:"Oldbie Discount",
-        header:"why did i make this",
-        note:"I think instead of a newbie discount we have an oldbie discount where I get<br>80 cubes for free and have all my bill paid for me and I get a house and a car and<br>a sexy trophy wife who cooks me big fucking steak and baked potatoes every night",
-        footer:"i spent too much time on this",
-        notice:"0 per LemonSoda",
-        background:"holidays/background4", cookie:"holidays/cookie4", currency:"token", price:"0.1",
+        name:"Artistic Package",
+        header:"Bribing always wins!",
+        note:"The Fan-Art Box has returned, and so is this package!<br>Draw some fan-arts and receive amazing rewards!",
+        footer:"Obtain this package by submitting to the <span class='discord_mention'>Fan-Art Box</span> 3 times.",
+        notice:"3 per member (3/3)",
+        background:"holidays/background2", cookie:"holidays/cookie2", currency:"method4", price:"3",
         colors:{
-            header: "#93caf6",
+            header: "rgb(197, 157, 219)",
             details:{
-                header: "#6379c4c2", item:"#5881d0", image:"#2e426a"
+                header: "#9550b59c", item:"#a888c9", image:"#634f75"
             }
         },
         details:[
-            {name:"HyperCubes", image:"cube", count:80},
-            {name:"Bills", image:"bill", count:"Paid"},
-            {name:"House", image:"home", count:1},
-            {name:"Car", image:"bravecar", count:1},
-            {name:"Sexy Trophy Wife", image:"trophy", count:1}
+            {separator:true, label:"PICK ANY 2"},
+            {name:"Gold Shop Pass", image:"gold_pass", count:1},
+            {name:"DarkCube", image:"darkcube", count:1},
+            {name:"Friend Mirror", image:"mirror", count:1}
         ]
-    }
+    },
+    // {
+    //     name:"Oldbie Discount",
+    //     header:"why did i make this",
+    //     note:"I think instead of a newbie discount we have an oldbie discount where I get<br>80 cubes for free and have all my bill paid for me and I get a house and a car and<br>a sexy trophy wife who cooks me big fucking steak and baked potatoes every night",
+    //     footer:"i spent too much time on this",
+    //     notice:"0 per LemonSoda",
+    //     background:"holidays/background4", cookie:"holidays/cookie4", currency:"token", price:"0.1",
+    //     colors:{
+    //         header: "#93caf6",
+    //         details:{
+    //             header: "#6379c4c2", item:"#5881d0", image:"#2e426a"
+    //         }
+    //     },
+    //     details:[
+    //         {name:"HyperCubes", image:"cube", count:80},
+    //         {name:"Bills", image:"bill", count:"Paid"},
+    //         {name:"House", image:"home", count:1},
+    //         {name:"Car", image:"bravecar", count:1},
+    //         {name:"Sexy Trophy Wife", image:"trophy", count:1}
+    //     ]
+    // }
 ];
 
 let index = 0;
@@ -115,6 +120,7 @@ function updatePackage(package) {
     $(".package_cookie").attr("src", `images/${package.cookie}.png`);
     $(".button.package > .flex > .text_price").text(package.price.toLocaleString());
     $(".header").css("background-color", package.colors.details.header);
+    $(".package_details").css("height", "");
 
     if (!package.notice) $(".button.package > .text_notice").text("1 per member");
     else $(".button.package > .text_notice").text(package.notice);
@@ -125,8 +131,19 @@ function updatePackage(package) {
     if (package.method4) $(".method4").show();
     else $(".method4").hide();
 
+    if (package.details.length >= 5)
+    $(".package_details").css("height", "auto");
+
     $(".package_details > .content").empty();
     package.details.forEach(item => {
+        if (item.separator) {
+          $(".package_details > .content").append(
+            `<div class="flex separator">
+                <div></div>${item.label}<div></div>
+            </div>`
+          );
+          return;
+        }
         $(".package_details > .content").append(
             `<div class="flex item" style="background-color:${package.colors.details.item}">
                 <div class="flex image" style="background-color:${package.colors.details.image}">
@@ -134,7 +151,7 @@ function updatePackage(package) {
                 </div>
                 <div class="flex flexcol">
                     <p class="text_border text_small">${item.name}</p>
-                    <p class="text_border">${item.count}</p>
+                    <p class="text_border">${item.count.toLocaleString()}</p>
                 </div>
             </div>`
         );

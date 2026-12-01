@@ -334,7 +334,8 @@ h4.text_title.package {
 }
 
 .button img {
-    width: 25%;
+    height: 40px;
+    margin-top: 5px;
     margin-left: 10px;
 }
 
@@ -444,6 +445,7 @@ h4.text_title.package {
 
 .package_details > .content > .item > .flex > p {
     padding: 0 10px;
+    padding-bottom: 5px;
     font-size: 30px;
     line-height: 30px;
     color: white;
@@ -453,6 +455,18 @@ h4.text_title.package {
     padding: 2px 10px;
     font-size: 20px;
     line-height: 25px;
+}
+
+.package_details > .content > .separator {
+    width: 100%;
+    color: white;
+}
+
+.package_details > .content > .separator > div {
+    flex: 1;
+    height: 1px;
+    margin: 5px;
+    background-color: white;
 }
 
 .text_note {
